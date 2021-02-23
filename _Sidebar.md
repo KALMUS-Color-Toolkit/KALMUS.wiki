@@ -1,14 +1,15 @@
 <details>
 <summary>kalmus.utils</summary>
-Artist  
-measure_utils  
-visualization_utils  
+Artist<br>  
+measure_utils<br>  
+visualization_utils<br>  
 </p>
 </details>
 
 <details>
 <summary>kalmus.barcodes</summary>
-Barcode  
+Barcode
+  
 BarcodeGenerator  
 </p>
 </details>    
