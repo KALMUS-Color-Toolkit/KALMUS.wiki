@@ -1,6 +1,6 @@
 <details>
 <summary>kalmus.utils</summary>
-[Artist](https://github.com/KALMUS-Color-Toolkit/KALMUS/wiki/kalmus.utils.Artist)<br>
+<a href="https://github.com/KALMUS-Color-Toolkit/KALMUS/wiki/kalmus.utils.Artist">Artist</a><br>
 measure_utils<br>
 visualization_utils<br>
 </p>
