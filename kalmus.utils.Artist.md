@@ -1,1 +1,0 @@
-### compute_dominant_color(image, n_clusters=3, max_iter=10, threshold_error=1.0, attempts=10):
