@@ -69,7 +69,7 @@ Alternatively, in the version 1.3.7 and above, you can check the version of ints
 KALMUS has a low-level API, high-level command line, and Graphic user interface for audience from all 
 backgrounds to take advantage of its functionality. 
 
-To get started on kalmus, we encourage you to check the Jupyter notebook tutorials in the [notebooks](notebooks) 
+To get started on kalmus, we encourage you to check the Jupyter notebook tutorials in the [notebooks](https://github.com/KALMUS-Color-Toolkit/KALMUS/blob/master/notebooks/) 
 folder. We currently provide the interactive notebook tutorial for users to get started on KALMUS using its API or GUI. 
 A similar tutorial on command line interface (new feature in v1.3.7) will be available soon.
 
