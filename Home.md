@@ -22,12 +22,12 @@ KALMUS utilizes the movie barcode as a visualization of the film's color. It has
  both a low-level API and high-level command line and Graphic user interface for audience from all backgrounds to take
  advantage of its functionality. 
 
-- What is a Movie Barcode: [KALMUS: tools for color analysis of films](paper/joss-paper.md)   
+- What is a Movie Barcode: [KALMUS: tools for color analysis of films](https://github.com/KALMUS-Color-Toolkit/KALMUS/blob/master/paper/joss-paper.md)   
 - How do I install the KALMUS: [KALMUS Installation Guide](https://kalmus-color-toolkit.github.io/KALMUS/install.html) 
 and [KALMUS PyPI Homepage](https://pypi.org/project/kalmus/).
-- How do I use the KALMUS: [Notebook Tutorials for KALMUS'S API and GUI](notebooks)
-- How do I contribute to the KALMUS: [KALMUS Contribution Guidelines](CODE_OF_CONDUCT.md)
-- How to run KALMUS's automated test suite: [Auomated Test Suite](tests/)
+- How do I use the KALMUS: [Notebook Tutorials for KALMUS'S API and GUI](https://github.com/KALMUS-Color-Toolkit/KALMUS/tree/master/notebooks)
+- How do I contribute to the KALMUS: [KALMUS Contribution Guidelines](https://github.com/KALMUS-Color-Toolkit/KALMUS/blob/master/CODE_OF_CONDUCT.md)
+- How to run KALMUS's automated test suite: [Auomated Test Suite](https://github.com/KALMUS-Color-Toolkit/KALMUS/tree/master/tests)
 
 
 # API Documentation
@@ -73,8 +73,8 @@ To get started on kalmus, we encourage you to check the Jupyter notebook tutoria
 folder. We currently provide the interactive notebook tutorial for users to get started on KALMUS using its API or GUI. 
 A similar tutorial on command line interface (new feature in v1.3.7) will be available soon.
 
-- [Notebook Tutorial for Graphic User Interface](notebooks/user_guide_for_kalmus_gui.ipynb)
-- [Notebook Tutorial for Application Programming Interface](notebooks/user_guide_for_kalmus_api.ipynb)
+- [Notebook Tutorial for Graphic User Interface](https://github.com/KALMUS-Color-Toolkit/KALMUS/blob/master/notebooks/user_guide_for_kalmus_gui.ipynb)
+- [Notebook Tutorial for Application Programming Interface](https://github.com/KALMUS-Color-Toolkit/KALMUS/blob/master/notebooks/user_guide_for_kalmus_api.ipynb)
 - [ ] TODO: **Notebook/Markdown Tutorial for Command Line Interface**
 
 # Contribution
@@ -84,7 +84,7 @@ kalmus package, please first contact the project maintainers by email <yc015@buc
 your bug fixex or new features changing the current behavior of package, please specify the changed behaviors and 
 reasons for changing in the discussion with project maintainers. 
 
-We encourage inclusive and friendly discussion. Please follow our [code of conduct](CODE_OF_CONDUCT.md) when 
+We encourage inclusive and friendly discussion. Please follow our [code of conduct](https://github.com/KALMUS-Color-Toolkit/KALMUS/blob/master/CODE_OF_CONDUCT.md) when 
 communicating. 
 
 # Test suite
@@ -97,7 +97,7 @@ To run the test suite:
 - Go to the top directory of cloned KALMUS project
 - Use command `$ python -m pytest tests --cov=kalmus --cov-config=.coveragerc --cov-report term-missing`
 
-See [Test Suite Guide](tests/README.md) under the tests folder for more details.
+See [Test Suite Guide](https://github.com/KALMUS-Color-Toolkit/KALMUS/tree/master/tests/README.md) under the tests folder for more details.
 
 # Acknowledgment
 
