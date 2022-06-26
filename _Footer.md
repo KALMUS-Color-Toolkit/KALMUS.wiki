@@ -1,1 +1,1 @@
-Contact Maintainer: Yida Chen, <yc015@bucknell.edu>
+Contact Maintainer: Yida Chen, <yidachen@g.harvard.edu>
